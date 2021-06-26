@@ -1,5 +1,5 @@
 Scoped CSS basics:
-+ add `&\` before any CSS selector to scope it
++ add `\&` before any CSS selector to scope it
 + add `class="scoped"` to a `<style>` element to enable scoping
 + Scoped CSS looks at the parent element of the `<style>`
   
@@ -54,4 +54,4 @@ which is most challenging.
 1. Scoped CSS allows for CSS to be placed directly beside the HTML using it. 
 2. You can create as many CSS insertion points as needed.
 3. The `>` selector can dial in the level of scoping for your needs.
-4. Anytime you change the HTML you won't need to look for the corresponding CSS.
+4. Any time you change the HTML you won't need to look for the corresponding CSS.
