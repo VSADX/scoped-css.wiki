@@ -14,7 +14,7 @@ This could be the most beautiful CSS design in the world. So what's wrong?
 2. This class is going to get lost in our website's CSS, we're going to be scrolling or searching for `.my-div-p-3`
 3. Media queries don't help our problem at all, responsive design adds more variables to watch out for.
   
-#### What does Scoped CSS let us do?
+## What does Scoped CSS let us do?
 We have CSS that expects precise HTML, so let's do it that way!
 ```html
 <div>
@@ -27,7 +27,7 @@ We have CSS that expects precise HTML, so let's do it that way!
 </div>
 ```
   
-#### What's the difference?
+## What's the difference?
 1. The styles are directly beside the HTML
 2. Less CSS is in files that contain actually reusable CSS
 3. If you want to rearrange your HTML, the CSS is right there, you can see how it matches up or not
